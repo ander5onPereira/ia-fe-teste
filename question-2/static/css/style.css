@@ -1,0 +1,95 @@
+body {
+  font-family: Arial;
+  background: #f5f5f5;
+  padding: 0 40px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.users {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.header {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.icon {
+  cursor: pointer;
+  color: #0000007c;
+}
+.icon:hover {
+  opacity: 0.8;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+}
+
+img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+}
+
+.users.list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.users.list .card {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 20px;
+  /* width: 100%; */
+}
+
+.users.list img {
+  width: 80px;
+  height: 80px;
+  flex-shrink: 0;
+}
+
+.users.list h3 {
+  margin: 0 0 8px 0;
+}
+
+.users.list p {
+  margin: 0;
+}
+
+.logo {
+  width: 80px;
+  height: auto;
+  border-radius: 0px !important;
+}
+@media (max-width: 768px) {
+  body {
+    padding: 0 10px;
+  }
+  .users.list img {
+    width: 60px;
+    height: 60px;
+  }
+  h1 {
+    font-size: 24px;
+  }
+  .logo {
+    width: 60px;
+  }
+}

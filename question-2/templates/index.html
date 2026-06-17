@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Usuários Random User</title>
+    <link
+      rel="icon"
+      href="{{ url_for('static', filename='images/logomarca.png') }}"
+    />
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/style.css') }}"
+    />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="header">
+        <img
+          src="{{ url_for('static', filename='images/logomarca.png') }}"
+          alt="Random User"
+          class="logo"
+        />
+        <h1>Lista de Usuários</h1>
+
+        <i
+          id="list-icon"
+          data-lucide="rows-3"
+          class="icon"
+          onclick="toggleView()"
+        ></i>
+
+        <i
+          id="grid-icon"
+          data-lucide="grid-3x3"
+          class="icon"
+          onclick="toggleView()"
+          style="display: none"
+        ></i>
+      </div>
+
+      <div id="users" class="users">
+        {% for user in users %}
+
+        <div class="card">
+          <img src="{{ user.photo }}" alt="{{ user.name }}" />
+
+          <div class="content">
+            <h3>{{ user.name }}</h3>
+            <p>{{ user.email }}</p>
+          </div>
+        </div>
+
+        {% endfor %}
+      </div>
+    </div>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+  </body>
+</html>
