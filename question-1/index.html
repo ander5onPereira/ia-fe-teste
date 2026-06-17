@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebNova</title>
+    <link rel="icon" href="/logo.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container nav">
+        <div class="logo">
+          <img src="/logo.png" alt="WebNova Logo" class="logo-img" />
+        </div>
+        <nav>
+          <ul class="menu">
+            <li><a href="#">Início</a></li>
+            <li><a href="#contact">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero container">
+      <div class="hero-content">
+        <h1>Soluções digitais que impulsionam seu negócio</h1>
+        <p>
+          Desenvolvemos sites e aplicações modernas para sua empresa crescer
+          online.
+        </p>
+        <button>Saiba Mais</button>
+      </div>
+      <div class="hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200"
+          alt="Laptop"
+        />
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Fale Conosco</h2>
+        <form id="contactForm">
+          <input type="text" placeholder="Nome" required />
+          <input type="email" placeholder="E-mail" required />
+          <textarea placeholder="Mensagem" required></textarea>
+          <button type="submit">Enviar Mensagem</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 WebNova</p>
+        <div class="socials">
+          <a target="_blank" href="#">Facebook</a>
+          <a target="_blank" href="#">Instagram</a>
+          <a target="_blank" href="#">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+
+    <div id="customAlert" class="custom-alert" role="status" aria-live="polite">
+      <div class="custom-alert__content">
+        <span class="custom-alert__message">Mensagem enviada com sucesso!</span>
+        <button
+          type="button"
+          class="custom-alert__close"
+          aria-label="Fechar alerta"
+        >
+          ×
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
